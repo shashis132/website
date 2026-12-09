@@ -1534,6 +1534,10 @@ main > .logo-band + .chapter.chapter-major {
   text-decoration: none;
 }
 .footer-col a:hover { color: var(--text-max); text-decoration: underline; text-underline-offset: 3px; }
+/* WhatsApp: the Try-for-₹9 button style inside the Let's connect column. */
+.footer-col .footer-wa-item { margin-top: 10px; }
+.footer-col a.footer-wa { color: var(--ink); font-size: 1rem; min-height: 48px; }
+.footer-col a.footer-wa:hover { color: var(--ink); text-decoration: none; }
 
 .footer-bottom {
   display: flex;
