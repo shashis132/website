@@ -1562,6 +1562,8 @@ main > .logo-band + .chapter.chapter-major {
   text-underline-offset: 3px;
 }
 .footer-legal a:hover { color: var(--text-max); }
+/* Company line: its own row at the very bottom of the footer. */
+.footer-company { flex-basis: 100%; margin: 0; color: var(--text-subtle); font-size: 0.8125rem; }
 
 /* ---------- 21. Image dialog ---------- */
 
