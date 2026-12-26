@@ -45,10 +45,10 @@
     },
     {
       "@type": "Question",
-      "name": "What does the ₹9 trial include?",
+      "name": "What does the ₹99 trial include?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Seven days of full access to everything, bookkeeping, GST information, bank matching, alerts and Ask GeniusCFO, on your own books. You pay ₹9 once on Razorpay, sign up, and start the same day. There is no UPI mandate and nothing is charged automatically afterwards."
+        "text": "Seven days of full access to everything, bookkeeping, GST information, bank matching, alerts and Ask GeniusCFO, on your own books. You pay ₹99 once on Razorpay, sign up, and start the same day. There is no UPI mandate and nothing is charged automatically afterwards."
       }
     },
     {
@@ -61,7 +61,7 @@
     },
     {
       "@type": "Question",
-      "name": "Why does the trial cost ₹9?",
+      "name": "Why does the trial cost ₹99?",
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Because a free trial brought in fake sign-ups and people who worked through the AI credits meant for trials without any intention of using the product. A small payment keeps the trial for real businesses and keeps the AI allowance available to them."

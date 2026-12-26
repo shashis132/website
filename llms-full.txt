@@ -50,9 +50,9 @@ replace professional judgement: firms review prepared entries and retain final s
 All prices are in Indian rupees and exclude 18% GST. The GST-inclusive total is shown against the
 selected plan. Billing is monthly or every three months; the three-month option is billed once for
 three months of access and costs 20% less than the monthly rate. Every plan begins with a 7-day
-trial with full access. Business and CA/Firm plans both start with a one-time ₹9 payment on Razorpay, after which
+trial with full access. Business and CA/Firm plans both start with a one-time ₹99 payment on Razorpay, after which
 the visitor signs up and the 7 days begin. No UPI mandate is set up and nothing is
-charged automatically after the trial. The ₹9 charge exists because a free trial attracted fake
+charged automatically after the trial. The ₹99 charge exists because a free trial attracted fake
 sign-ups that used up the AI credits meant for trials. After the trial the customer chooses
 a plan and pays via Razorpay; if they do not, the AI stops while books, statements, GST screens and
 manual entry keep working and nothing is deleted.
@@ -84,8 +84,8 @@ Every plan carries the full product — books, GST, TDS, ITR, unlimited workflow
 Intelligence Hub. Plans differ in the AI allowance, the level of support, and how many companies
 and members are covered.
 
-The website does not sell plans directly. Business pricing actions lead to the ₹9 trial payment on
-Razorpay and then to sign-up; CA/Firm pricing actions lead to the same ₹9 trial. Plans are chosen and paid for inside the product after the trial.
+The website does not sell plans directly. Business pricing actions lead to the ₹99 trial payment on
+Razorpay and then to sign-up; CA/Firm pricing actions lead to the same ₹99 trial. Plans are chosen and paid for inside the product after the trial.
 
 ## Questions and answers — GeniusCFO for business owners
 
@@ -121,11 +121,11 @@ Yes. It works on phone and desktop, so you can check numbers, read warnings and 
 
 It was built for AI from the start. In older apps you type entries and the AI helps around the edges. In GeniusCFO the AI books the entries and you check them. Read the full comparison.
 
-### What does the ₹9 trial include?
+### What does the ₹99 trial include?
 
-Seven days of full access to everything, on your own books: bookkeeping, Tally Connect, GST, TDS, income tax, bank matching, warnings and Ask GeniusCFO. You pay ₹9 once on Razorpay, sign up and start the same day. There is no card, no UPI mandate and nothing is charged automatically afterwards. At the end of the 7 days you choose a plan. If you don't, the AI stops while your books, statements and GST screens keep working, and nothing is deleted.
+Seven days of full access to everything, on your own books: bookkeeping, Tally Connect, GST, TDS, income tax, bank matching, warnings and Ask GeniusCFO. You pay ₹99 once on Razorpay, sign up and start the same day. There is no card, no UPI mandate and nothing is charged automatically afterwards. At the end of the 7 days you choose a plan. If you don't, the AI stops while your books, statements and GST screens keep working, and nothing is deleted.
 
-### Why does the trial cost ₹9?
+### Why does the trial cost ₹99?
 
 Because a free trial brought in fake sign-ups, and people who used up the AI credits meant for trials with no plan to use the product. A small payment keeps the trial for real businesses and firms, and keeps the AI allowance for them.
 
@@ -247,13 +247,13 @@ Team is ₹3,999 a month for 3 client companies and 2 extra members. Enterprise 
 
 ### How does the firm trial work?
 
-The same way as for businesses. Pay ₹9 once on Razorpay, sign up, and use everything for 7 days. Nothing is charged afterwards. At the end you choose a firm plan inside the app.
+The same way as for businesses. Pay ₹99 once on Razorpay, sign up, and use everything for 7 days. Nothing is charged afterwards. At the end you choose a firm plan inside the app.
 
-### What does the ₹9 trial include?
+### What does the ₹99 trial include?
 
-Seven days of full access to everything, on your own books: bookkeeping, Tally Connect, GST, TDS, income tax, bank matching, warnings and Ask GeniusCFO. You pay ₹9 once on Razorpay, sign up and start the same day. There is no card, no UPI mandate and nothing is charged automatically afterwards. At the end of the 7 days you choose a plan. If you don't, the AI stops while your books, statements and GST screens keep working, and nothing is deleted.
+Seven days of full access to everything, on your own books: bookkeeping, Tally Connect, GST, TDS, income tax, bank matching, warnings and Ask GeniusCFO. You pay ₹99 once on Razorpay, sign up and start the same day. There is no card, no UPI mandate and nothing is charged automatically afterwards. At the end of the 7 days you choose a plan. If you don't, the AI stops while your books, statements and GST screens keep working, and nothing is deleted.
 
-### Why does the trial cost ₹9?
+### Why does the trial cost ₹99?
 
 Because a free trial brought in fake sign-ups, and people who used up the AI credits meant for trials with no plan to use the product. A small payment keeps the trial for real businesses and firms, and keeps the AI allowance for them.
 
@@ -262,9 +262,9 @@ Source: https://geniuscfo.ai/pricing
 
 ### How long is the trial?
 
-Every plan starts with a 7-day trial with full access from day one. Businesses and CA firms pay ₹9 once on Razorpay to start and sign up straight after. No UPI mandate is set up and nothing is charged automatically after the trial.
+Every plan starts with a 7-day trial with full access from day one. Businesses and CA firms pay ₹99 once on Razorpay to start and sign up straight after. No UPI mandate is set up and nothing is charged automatically after the trial.
 
-### Why does the business trial cost ₹9?
+### Why does the business trial cost ₹99?
 
 Because a free trial brought in fake sign-ups and people who worked through the AI credits meant for trials without any intention of using the product. A small payment keeps the trial for real businesses and keeps the AI allowance available to them. CA/Firm trials begin with a booked demo, so they stay free.
 
@@ -318,15 +318,15 @@ No. Connect the Gmail or Zoho inbox that receives your Petpooja sales reports, a
 
 No. Your accountant reviews the same books in the same workspace you use, with the source document attached to every entry, and still files your returns. Nothing here replaces your accountant.
 
-### What does the ₹9 trial include?
+### What does the ₹99 trial include?
 
-Seven days of full access to everything, bookkeeping, GST, TDS and income tax information, bank matching, alerts and Ask GeniusCFO, on your own books. You pay ₹9 once on Razorpay, sign up, and start the same day. There is no UPI mandate and nothing is charged automatically afterwards.
+Seven days of full access to everything, bookkeeping, GST, TDS and income tax information, bank matching, alerts and Ask GeniusCFO, on your own books. You pay ₹99 once on Razorpay, sign up, and start the same day. There is no UPI mandate and nothing is charged automatically afterwards.
 
 ### What happens after the seven days?
 
 Nothing is charged automatically. You choose a plan inside the product. If you don't, the AI stops while your books, statements and GST screens keep working, and nothing is deleted.
 
-### Why does the trial cost ₹9?
+### Why does the trial cost ₹99?
 
 Because a free trial brought in fake sign-ups and people who worked through the AI credits meant for trials without any intention of using the product. A small payment keeps the trial for real businesses and keeps the AI allowance available to them.
 
@@ -404,7 +404,7 @@ Yes. TallyPrime 7.1, released in June 2026, added TallyIra, including a tool tha
 
 ### Is there free AI accounting software in India?
 
-Some tools have free plans, such as Zoho Books for businesses under ₹25 lakh revenue, and the basic versions of Vyapar, Refrens, hisabkitab and Khatabook. GeniusCFO's trial costs ₹9 for 7 days of full access.
+Some tools have free plans, such as Zoho Books for businesses under ₹25 lakh revenue, and the basic versions of Vyapar, Refrens, hisabkitab and Khatabook. GeniusCFO's trial costs ₹99 for 7 days of full access.
 
 ### Which AI accounting software handles GST, TDS and income tax together?
 

@@ -47,7 +47,7 @@
   const CAL_NAMESPACE = "30min";
 
   /* --------------------------------------------------------------------
-     "Try for ₹9" — the business route out of the lead form.
+     "Try for ₹99" — the business route out of the lead form.
 
      After Step 2, a business visitor is sent to this Razorpay Payment Page
      instead of the Cal.com booking. Razorpay forwards them to the GeniusCFO
@@ -417,9 +417,9 @@
      Multi-step lead form
      Step 1 — contact and role. Step 2 — triage (only on a form that still
      carries it). Since 27 Nov 2026 every form on the site, business and
-     CA/Firm, is data-lead-payment-only: every role takes the ₹9 route.
+     CA/Firm, is data-lead-payment-only: every role takes the ₹99 route.
      Step 3 — one of two routes, decided by the role chosen in Step 1:
-       payment  business visitors on the business page go to the ₹9
+       payment  business visitors on the business page go to the ₹99
                 Razorpay page (TRIAL_PAYMENT_URL), then to sign-up;
        booking  CA and vCFO firms, and everyone on the CA/Firm page, get
                 the Cal.com inline booking.
@@ -663,8 +663,8 @@
     const isFirm = () => FIRM_ROLES.indexOf(state.role) > -1;
 
     /* A form carrying data-lead-payment-only has no booking panel at all, so
-       every role takes the ₹9 route. Without it the markup decides where the
-       ₹9 route is offered and the role decides who takes it. */
+       every role takes the ₹99 route. Without it the markup decides where the
+       ₹99 route is offered and the role decides who takes it. */
     const paymentOnly = root.hasAttribute("data-lead-payment-only");
     const route = () => (paymentStep && TRIAL_PAYMENT_URL && (paymentOnly || !isFirm())) ? "payment" : "booking";
 
@@ -696,7 +696,7 @@
         event_id: state.eventId || "",
         role: state.role,
         track: track,
-        trial_amount: 9,
+        trial_amount: 99,
         currency: "INR"
       });
       if (paymentTimer) window.clearTimeout(paymentTimer);
@@ -950,7 +950,7 @@
         whatsapp_optin: consent && consent.checked ? "yes" : "no"
       });
       send({ step: "1", event_id: state.eventId });
-      /* Businesses and firms both take the ₹9 route now, so both get the
+      /* Businesses and firms both take the ₹99 route now, so both get the
          identity beacon that joins the Razorpay payment to the ad visit. */
       if (route() === "payment") sendLeadIdentity(phone, field("email") ? email : "", value("interested_plan"));
       resetCaptcha();
@@ -963,7 +963,7 @@
     const submitStepTwo = (event) => {
       event.preventDefault();
       /* Step 2 saves the triage answers and opens Step 3 — Cal.com or the
-         ₹9 payment page, by route. Neither a booked appointment nor a
+         ₹99 payment page, by route. Neither a booked appointment nor a
          completed payment has happened yet, so no conversion event fires
          here. */
       const consentField = field("consent");
@@ -1404,7 +1404,7 @@
     if (selected) selected.setAttribute("aria-current", "true");
 
     /* The shared pricing page ships its header, menu and floating CTA as
-       the business route ("Try for ₹9"). A visitor who arrived as
+       the business route ("Try for ₹99"). A visitor who arrived as
        ?audience=ca-firms is offered the firm route instead, with the same
        campaign parameters carried over. */
     if (audience === "ca-firms") {

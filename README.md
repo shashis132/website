@@ -78,12 +78,12 @@ Serve this folder over HTTP. With a basic static server, preview:
 
 The trailing slash is a local static-server detail. Production canonical URLs do not use a trailing slash.
 
-## Try for ₹9: the business route
+## Try for ₹99: the business route
 
 Since 11 September 2026 the business audience is not offered a demo. Every
-business-facing CTA reads "Try for ₹9" and leads to the lead form on
+business-facing CTA reads "Try for ₹99" and leads to the lead form on
 `/business`, which is a single step: the contact details, written to the
-lead Sheet as before, and a "Try for ₹9" button that sends the visitor to
+lead Sheet as before, and a "Try for ₹99" button that sends the visitor to
 the Razorpay payment page `https://rzp.io/rzp/tryfor9`. Razorpay forwards
 them to the app sign-up after payment, where the 7-day trial starts. The
 two triage questions and the slot booking are gone for businesses. The
@@ -96,9 +96,9 @@ CA and vCFO firms keep the demo route. Every firm-facing CTA reads
 questions, then the Cal.com booking; the trial is 7 days and free). A
 visitor on `/business` who picks a firm role sees the button change to
 "Book a Demo" and lands on the booking instead of the payment, so firms
-are never sent to the ₹9 page.
+are never sent to the ₹99 page.
 
-`/pricing` is shared: its business CTAs read "Try for ₹9" and its firm
+`/pricing` is shared: its business CTAs read "Try for ₹99" and its firm
 CTAs "Book a Demo"; the header, menu and floating CTA switch to the firm
 wording when the page is opened with `?audience=ca-firms`. The trial
 section and FAQ explain both routes.
@@ -140,7 +140,7 @@ section and FAQ explain both routes.
 - The placeholder demo form became a live three-step lead form. Steps 1 and 2
   post to the existing Google Apps Script lead Sheet receiver; Step 3 books on
   Cal.com.
-- Every pricing CTA booked a demo (since superseded for businesses by the ₹9
+- Every pricing CTA booked a demo (since superseded for businesses by the ₹99
   route above). The website does not sell a plan directly.
 
 `VERCEL-SETUP.md` covers the lead Sheet, Cal.com, GTM and production hosting.
