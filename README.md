@@ -87,7 +87,7 @@ lead Sheet as before, and a "Try for ₹99" button that sends the visitor to
 the Razorpay payment page `https://rzp.io/rzp/tryfor9`. Razorpay forwards
 them to the app sign-up after payment, where the 7-day trial starts. The
 two triage questions and the slot booking are gone for businesses. The
-reason for the ₹9, stated in the FAQ on `/business` and `/pricing`: a
+reason for the ₹99, stated in the FAQ on `/business` and `/pricing`: a
 free trial attracted fake sign-ups that used up the AI credits meant for
 trials.
 
